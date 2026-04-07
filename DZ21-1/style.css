@@ -1,0 +1,27 @@
+nav {
+	background: #FFFFFF;
+	font-family: sans-serif;
+	padding: 15px 30px;
+	border-radius: 10px;
+	box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+	margin-bottom: 30px;
+	text-align: center;
+
+
+}
+nav a:link {
+	text-decoration: none;
+	color: #4a90e2;
+	font-weight: 500;
+	margin: 0 10px;
+	transition: 0.3s;
+
+}
+body {
+	background: #FFB6C1;
+	text-align: center;
+
+	}
+
+
+
